@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óticas Revig - Vitrine de Produtos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">ÓTICAS <span class="logo-revig">REVIG</span></span>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo à Óticas Revig</h1>
+            <p>Encontre os melhores óculos para seu estilo</p>
+            <button class="btn btn-hero">Explorar Produtos</button>
+        </div>
+    </section>
+
+    <!-- Produtos Section -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2>Nossa Coleção</h2>
+            
+            <!-- Filtros -->
+            <div class="filtros">
+                <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+                <button class="filtro-btn" data-filtro="sol">Óculos de Sol</button>
+                <button class="filtro-btn" data-filtro="grau">Óculos de Grau</button>
+                <button class="filtro-btn" data-filtro="infantil">Infantil</button>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div class="produtos-grid" id="produtos-grid">
+                <!-- Produtos serão inseridos aqui via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre a Óticas Revig</h2>
+            <div class="sobre-content">
+                <div class="sobre-texto">
+                    <p>Com mais de 20 anos de experiência no mercado, a Óticas Revig oferece os melhores produtos em óptica, com qualidade garantida e atendimento personalizado.</p>
+                    <p>Nosso compromisso é proporcionar conforto e estilo a todos os nossos clientes.</p>
+                </div>
+                <div class="sobre-stats">
+                    <div class="stat">
+                        <h3>+500</h3>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>+1000</h3>
+                        <p>Produtos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>20+</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form class="formulario" id="formulario-contato">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn btn-dourado">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Óticas Revig. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal do Carrinho -->
+    <div class="modal" id="modal-carrinho">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Carrinho de Compras</h2>
+            <div class="carrinho-items" id="carrinho-items">
+                <!-- Itens do carrinho serão inseridos aqui -->
+            </div>
+            <div class="carrinho-total">
+                <h3>Total: R$ <span id="total-carrinho">0.00</span></h3>
+            </div>
+            <button class="btn btn-dourado">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
